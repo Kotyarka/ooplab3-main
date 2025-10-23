@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -pedantic CMakeFiles/figures_main.dir/main.cpp.o CMakeFiles/figures_main.dir/src/figures.cpp.o -o figures_main 

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -pedantic CMakeFiles/figures_tests.dir/tests/test_figures.cpp.o CMakeFiles/figures_tests.dir/src/figures.cpp.o -o figures_tests  /usr/local/lib/libgtest.a /usr/local/lib/libgtest_main.a /usr/local/lib/libgtest.a 

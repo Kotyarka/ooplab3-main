@@ -1,0 +1,5 @@
+/home/koty/oop3/ooplab3-main/build/CMakeFiles/figures_main.dir
+/home/koty/oop3/ooplab3-main/build/CMakeFiles/figures_tests.dir
+/home/koty/oop3/ooplab3-main/build/CMakeFiles/test.dir
+/home/koty/oop3/ooplab3-main/build/CMakeFiles/edit_cache.dir
+/home/koty/oop3/ooplab3-main/build/CMakeFiles/rebuild_cache.dir

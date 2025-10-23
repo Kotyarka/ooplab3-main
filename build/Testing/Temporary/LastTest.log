@@ -1,0 +1,122 @@
+Start testing: Oct 23 17:24 MSK
+----------------------------------------------------------
+1/1 Testing: FiguresTests
+1/1 Test: FiguresTests
+Command: "/home/koty/oop3/ooplab3-main/build/figures_tests"
+Directory: /home/koty/oop3/ooplab3-main/build
+"FiguresTests" start time: Oct 23 17:24 MSK
+Output:
+----------------------------------------------------------
+Running comprehensive test suite for geometric figures
+Testing: Triangle, Square, Rectangle
+Areas: Triangle(3-4-5), Square(2x2), Rectangle(4x2)
+[==========] Running 26 tests from 6 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from FigureTest
+[ RUN      ] FigureTest.TriangleAreaAndCenter
+[       OK ] FigureTest.TriangleAreaAndCenter (0 ms)
+[ RUN      ] FigureTest.SquareAreaAndCenter
+[       OK ] FigureTest.SquareAreaAndCenter (0 ms)
+[ RUN      ] FigureTest.RectangleAreaAndCenter
+[       OK ] FigureTest.RectangleAreaAndCenter (0 ms)
+[ RUN      ] FigureTest.TriangleInputOutput
+[       OK ] FigureTest.TriangleInputOutput (0 ms)
+[ RUN      ] FigureTest.SquareInputOutput
+[       OK ] FigureTest.SquareInputOutput (0 ms)
+[ RUN      ] FigureTest.RectangleInputOutput
+[       OK ] FigureTest.RectangleInputOutput (0 ms)
+[----------] 6 tests from FigureTest (0 ms total)
+
+[----------] 3 tests from CopyMoveTest
+[ RUN      ] CopyMoveTest.TriangleCopyAndMove
+[       OK ] CopyMoveTest.TriangleCopyAndMove (0 ms)
+[ RUN      ] CopyMoveTest.SquareCopyAndMove
+[       OK ] CopyMoveTest.SquareCopyAndMove (0 ms)
+[ RUN      ] CopyMoveTest.RectangleCopyAndMove
+[       OK ] CopyMoveTest.RectangleCopyAndMove (0 ms)
+[----------] 3 tests from CopyMoveTest (0 ms total)
+
+[----------] 7 tests from ComparisonTest
+[ RUN      ] ComparisonTest.TriangleEquality
+[       OK ] ComparisonTest.TriangleEquality (0 ms)
+[ RUN      ] ComparisonTest.SquareEquality
+[       OK ] ComparisonTest.SquareEquality (0 ms)
+[ RUN      ] ComparisonTest.RectangleEquality
+[       OK ] ComparisonTest.RectangleEquality (0 ms)
+[ RUN      ] ComparisonTest.TriangleInequality
+[       OK ] ComparisonTest.TriangleInequality (0 ms)
+[ RUN      ] ComparisonTest.SquareInequality
+[       OK ] ComparisonTest.SquareInequality (0 ms)
+[ RUN      ] ComparisonTest.RectangleInequality
+[       OK ] ComparisonTest.RectangleInequality (0 ms)
+[ RUN      ] ComparisonTest.DifferentTypesNotEqual
+[       OK ] ComparisonTest.DifferentTypesNotEqual (0 ms)
+[----------] 7 tests from ComparisonTest (0 ms total)
+
+[----------] 3 tests from PolymorphismTest
+[ RUN      ] PolymorphismTest.PolymorphicBehavior
+[       OK ] PolymorphismTest.PolymorphicBehavior (0 ms)
+[ RUN      ] PolymorphismTest.VectorOfFiguresTotalArea
+[       OK ] PolymorphismTest.VectorOfFiguresTotalArea (0 ms)
+[ RUN      ] PolymorphismTest.CloneMethod
+[       OK ] PolymorphismTest.CloneMethod (0 ms)
+[----------] 3 tests from PolymorphismTest (0 ms total)
+
+[----------] 4 tests from EdgeCaseTest
+[ RUN      ] EdgeCaseTest.SmallValues
+[       OK ] EdgeCaseTest.SmallValues (0 ms)
+[ RUN      ] EdgeCaseTest.DefaultConstructors
+[       OK ] EdgeCaseTest.DefaultConstructors (0 ms)
+[ RUN      ] EdgeCaseTest.InvalidInputHandling
+/home/koty/oop3/ooplab3-main/tests/test_figures.cpp:343: Failure
+Expected: iss_tri >> tri throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+/home/koty/oop3/ooplab3-main/tests/test_figures.cpp:344: Failure
+Expected: iss_square >> square throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+/home/koty/oop3/ooplab3-main/tests/test_figures.cpp:345: Failure
+Expected: iss_rect >> rect throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+[  FAILED  ] EdgeCaseTest.InvalidInputHandling (0 ms)
+[ RUN      ] EdgeCaseTest.ZeroAreaFigures
+[       OK ] EdgeCaseTest.ZeroAreaFigures (0 ms)
+[----------] 4 tests from EdgeCaseTest (0 ms total)
+
+[----------] 3 tests from ArrayFunctionsTest
+[ RUN      ] ArrayFunctionsTest.CalculateTotalArea
+[       OK ] ArrayFunctionsTest.CalculateTotalArea (0 ms)
+[ RUN      ] ArrayFunctionsTest.RemoveFigureByIndex
+[       OK ] ArrayFunctionsTest.RemoveFigureByIndex (0 ms)
+[ RUN      ] ArrayFunctionsTest.PrintAllFiguresInfo
+[       OK ] ArrayFunctionsTest.PrintAllFiguresInfo (0 ms)
+[----------] 3 tests from ArrayFunctionsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 26 tests from 6 test suites ran. (0 ms total)
+[  PASSED  ] 25 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] EdgeCaseTest.InvalidInputHandling
+
+ 1 FAILED TEST
+
+=== Test Summary ===
+Core functionality tested:
+- Area and geometric center calculations
+- Input/output operations
+- Copy and move semantics
+- Figure comparisons
+- Polymorphic behavior and cloning
+- Edge cases and error handling
+- Array operations (total area, removal, printing)
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"FiguresTests" end time: Oct 23 17:24 MSK
+"FiguresTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 23 17:24 MSK
